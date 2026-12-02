@@ -103,12 +103,12 @@ The following technologies and tools are used in developing the application:
 **Team Name:** BYTE  
 **Section:** IT-2104
 
-| No. | Team Member | Assigned Role |
+| No. | Team Member |
 |---|---|---|
-| 1 | [Member Name] | [Assigned Role] |
-| 2 | [Member Name] | [Assigned Role] |
-| 3 | [Member Name] | [Assigned Role] |
-| 4 | [Member Name] | [Assigned Role] |
+| 1 | ANTIOLA, MATTHEW O.|
+| 2 | AYTONA, KIMBERLYN C.|
+| 3 | GUERRA KENNETH LWARENCE M.|
+| 4 | SISCAR, JACOB EPHRAIM R.|
 
 ## 9. OOP Concepts Demonstrated
 
@@ -230,7 +230,7 @@ The Booth Food Stall POS System was developed by the members of **BYTE** as thei
 
 Repository Name: Booth Food Stall POS System
 
-Repository Link: https://github.com/gravymnn/Booth-Food-Stall-POS-System
+Repository Link: https://github.com/23-09023-design/OBJECT-ORIENTED-PROGRAMMING-FINAL-PROJECT-GROUP-BYTE-
 
 Developed by BYTE.
 
