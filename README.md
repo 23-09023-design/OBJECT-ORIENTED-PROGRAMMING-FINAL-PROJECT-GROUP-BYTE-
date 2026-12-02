@@ -103,12 +103,10 @@ The following technologies and tools are used in developing the application:
 **Team Name:** BYTE  
 **Section:** IT-2104
 
-| No. | Team Member |
-|---|---|---|
-| 1 | ANTIOLA, MATTHEW O.|
-| 2 | AYTONA, KIMBERLYN C.|
-| 3 | GUERRA KENNETH LWARENCE M.|
-| 4 | SISCAR, JACOB EPHRAIM R.|
+ANTIOLA, MATTHEW O.
+AYTONA, KIMBERLYN C.
+GUERRA KENNETH LWARENCE M.
+SISCAR, JACOB EPHRAIM R.
 
 ## 9. OOP Concepts Demonstrated
 
